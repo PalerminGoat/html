@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+   <title>Mi primer pagina web seria</title>
+  </head>
+  <body>
+   <h1>Te quiero pepe</h1>
+    <form id="thisform"></form>
+  </body>
+  <!-- This is a comment-->
+  <!--How to check if HTML5 SUPPORTS A BROWSER FEATURE-->
+  <scipt>
+    let datepicker=document.createElement("input");
+    let formelement = document.getElementByID("thisform");
+    datepicker.setAttribute("type","date");
+    formelement.appendChild(datepicker);
+    if(datepicket.type == "text"){
+      alert("Date input not supported");
+    }
+   </scipt>
+</html>
+
